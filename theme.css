@@ -1,0 +1,102 @@
+.page { padding: 0 26px 0 28px; }
+window.xeno, window.xeno.csd, window.xeno.solid-csd {
+ background: #090909; color: white; padding: 0; margin: 0; border: 1px solid #303030;
+ border-radius: 5px; box-shadow: none; font: 13px "Segoe UI", "Liberation Sans", sans-serif;
+}
+window.xeno.maximized { border-radius: 0; border-color: #090909; }
+window.xeno .frame-header, window.xeno .frame-header.titlebar {
+ min-height: 0; margin: 0; padding: 0; background: #090909; border: 0;
+ border-radius: 5px 5px 0 0; box-shadow: none;
+}
+label, entry { font: 13px "Segoe UI", "Liberation Sans", sans-serif; color: #fff; }
+button, entry {
+ background: #090909; color: white; box-shadow: none; text-shadow: none;
+ border: 1px solid #303030; border-radius: 5px; padding: 0 14px; min-height: 34px; min-width: 0;
+}
+button:hover { background: #222; border-color: #484848; }
+button:active { background: #303030; }
+button:focus-visible, entry:focus-within, switch:focus-visible { outline: 1px solid #ddd; outline-offset: -2px; }
+button:disabled, button:disabled * { opacity: 1; color: white; }
+button label, .bold { font-weight: 600; }
+.top { padding-right: 13px; border-bottom: 1px solid #292929; }
+.top button.control, .brand button.fold, button.nav {
+ border: none; border-radius: 0; min-height: 27px; min-width: 29px; padding: 0; background: transparent;
+}
+.top button.control:hover, .brand button.fold:hover, button.nav:hover { background: #202020; }
+.top button.close:hover { background: #c63439; }
+window.xeno popover contents { background: #191919; color: white; border: 1px solid #353535; }
+window.xeno scrollbar { background: transparent; border: 0; }
+window.xeno scrollbar slider { background: #333; border: 0; border-radius: 4px; min-width: 6px; min-height: 6px; }
+window.xeno scrollbar slider:hover { background: #666; }
+window.xeno .thin-scroll > scrollbar,
+window.xeno .thin-scroll > scrollbar > range,
+window.xeno .thin-scroll > scrollbar > range > trough,
+window.xeno .thin-scroll > scrollbar slider {
+ min-width: 7px; min-height: 7px; margin: 0; padding: 0; border: none;
+}
+window.xeno scrolledwindow { border: none; box-shadow: none; }
+window.xeno scrolledwindow > undershoot, window.xeno scrolledwindow > overshoot { background: none; }
+.rail { min-width: 254px; border-right: 1px solid #303030; }
+.brand { min-height: 73px; padding: 0 20px 0 6px; margin-bottom: 18px; border-bottom: 1px solid #292929; }
+.brand button.fold { border-radius: 5px; }
+button.nav { min-height: 40px; padding-left: 14px; border-left: 2px solid transparent; }
+.rail > button.nav:nth-child(3), .rail > button.nav:nth-child(5) { margin-top: 1px; }
+button.nav label { color: #ccc; letter-spacing: -.4px; }
+button.nav.selected { background: #1a1a1a; border-left-color: white; }
+button.nav.selected label { color: white; }
+.rail.compact { min-width: 58px; }
+.rail.compact .brand { padding: 0 14px; }
+.rail.compact button.nav { padding-right: 15px; }
+.card { background: #1a1a1a; border: 1px solid #303030; border-radius: 8px; padding: 18px; }
+.heading { font-size: 16px; font-weight: bold; min-height: 20px; letter-spacing: -.25px; }
+.muted { color: #909090; }
+.small button { min-height: 28px; padding: 0 10px; border-radius: 4px; }
+.small button label { font-size: 12px; }
+.dash-links { min-height: 118px; padding: 18px 3px; }
+.dash-links button label { font-weight: 500; }
+.dash-section { min-height: 357px; padding: 14px; }
+.dash-section .muted { min-height: 17px; }
+.dash-section:last-child { min-height: 178px; }
+.update { min-height: 31px; border-bottom: 1px solid #2b2b2b; font-size: 12px; letter-spacing: -.15px; margin-right: 8px; }
+.section-title { font-size: 17px; font-weight: 700; }
+.file-group { background: #151517; border: 1px solid #2a2a2d; border-radius: 11px; }
+button.file-row { background: transparent; min-height: 58px; padding: 0 17px; border: none; border-radius: 0; }
+button.file-row + button.file-row { border-top: 1px solid #28282b; }
+button.file-row:hover { background: #1e1e22; }
+button.file-row:only-child, button.file-row:only-child:hover { border-radius: 10px; }
+button.file-row:first-child { border-top-left-radius: 10px; border-top-right-radius: 10px; }
+button.file-row:last-child { border-bottom-left-radius: 10px; border-bottom-right-radius: 10px; }
+button.file-row .symbol:last-child { opacity: .47; }
+button.file-row:hover .symbol:last-child { opacity: .95; }
+button.open-row { min-height: 68px; }
+.file-icon { min-height: 34px; min-width: 18px; padding: 0 8px; background: #252529; border-radius: 8px; }
+button.file-row .file-icon .symbol:last-child { opacity: .86; }
+.file-icon.file-luau { background: #222731; }
+.file-icon.file-book { background: #2d2633; }
+.file-icon.file-braces { background: #302a21; }
+button.file-row label.file-name, .file-name, .folder-name { font-size: 14px; font-weight: 650; }
+button.file-row label.small-meta, .small-meta { font-size: 12px; font-weight: 450; color: #9d9da7; }
+button.file-row label.modified { font-size: 12px; color: #bbb; }
+button.file-row label.active-badge { color: #65e1b6; background: #172e29; padding: 3px 9px; border-radius: 6px; font-size: 11px; }
+.file-empty { padding: 21px 17px; }
+.file-empty.spacious { padding: 35px 20px; }
+.file-empty .file-icon { min-height: 36px; }
+.key-list label.section-title { font-size: 15px; color: #f6f6f7; font-weight: 700; }
+.key-list label.keycap { font-size: 11px; }
+.file-empty button { min-height: 32px; }
+.file-empty .symbol { opacity: .78; }
+.library-heading { margin: 23px 30px 0; }
+.library-content { padding: 22px 30px; }
+.segments { padding: 3px; border: 1px solid #2a2a2e; background: #141416; border-radius: 9px; }
+button.segment { min-height: 27px; padding: 0 13px; border: 1px solid transparent; background: transparent; border-radius: 6px; }
+button.segment label { color: #a0a0a8; font-size: 12px; }
+button.segment:hover { background: #202023; }
+button.segment.chosen { border-color: #39393d; background: #2a2a2e; }
+button.segment.chosen label { color: #fff; }
+.folder-line { margin-bottom: 8px; }
+button.square { padding: 0; min-width: 34px; border-radius: 7px; }
+.files-search { background: #141416; border-radius: 7px; border: 1px solid #303034; padding: 0 6px 0 12px; }
+.files-search:focus-within { border-color: #67676e; }
+.files-search .symbol { opacity: .63; }
+.files-search entry { border: none; padding: 0 5px; background: transparent; min-width: 30px; outline: none; }
+.files-search button, .pager button { min-height: 26px; min-width: 26px; }

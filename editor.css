@@ -1,0 +1,95 @@
+/* Screenshot layout at 1080 × 761, with independently scrolling strips. */
+.local-editor { background: #0a0a0a; }
+.local-editor .doc-tabs {
+    /* Match Editor.TAB_INSET when changing the horizontal padding. */
+    padding: 11px 18px;
+    border-bottom: 1px solid #252525;
+}
+.local-editor .doc-tab, .local-editor .doc-add {
+    background: linear-gradient(90deg, #1b1b1b, #202020);
+    border-radius: 10px 10px 0 0;
+    border: 1px solid #303030;
+    min-height: 36px;
+}
+.local-editor .doc-tab.selected {
+    border-color: #a6a6a6;
+    border-bottom-color: #616161;
+    box-shadow: 0 0 14px rgba(255,255,255,.065), inset 0 -1px 0 rgba(255,255,255,.08);
+    background: linear-gradient(90deg, #1b1b1b, #121212);
+}
+.local-editor button.doc-add {
+    min-width: 43px;
+    min-height: 33px;
+    padding: 0;
+    margin: 2px 0 1px;
+}
+.local-editor .doc-add label { font-size: 19px; font-weight: 300; color: #999; }
+.local-editor .doc-tab button {
+    padding: 0;
+    border: none;
+    background: transparent;
+    min-width: 0;
+    min-height: 0;
+}
+.local-editor .doc-tab button.doc-select { padding-left: 14px; }
+.local-editor .doc-select label { font-size: 12px; color: #cacaca; font-weight: 700; }
+.local-editor .doc-tab.selected label, .local-editor .doc-add:hover label { color: #fff; }
+.local-editor .doc-tab button.doc-close {
+    opacity: 0;
+    background: #292929;
+    margin: 9px 12px 9px 4px;
+    min-width: 18px;
+    border-radius: 4px;
+    transition: opacity 100ms ease, background-color 100ms ease;
+}
+.local-editor .doc-tabs.multiple button.doc-close,
+.local-editor .doc-tab:hover button.doc-close,
+.local-editor .doc-tab:focus-within button.doc-close { opacity: 1; }
+.local-editor .doc-tab button.doc-close label { color: #999; font-weight: 400; }
+.local-editor .doc-tab button.doc-close:hover { background: #444; }
+.local-editor .doc-tab button.doc-close:hover label { color: #fff; }
+.local-editor .doc-add:hover,
+.local-editor .doc-tab:not(.selected):hover { background: #2b2b2b; }
+.local-editor .doc-tools { padding: 14px 18px; border-bottom: 1px solid #2b2b2b; }
+.local-editor .doc-tools button {
+    padding: 0 8px;
+    min-height: 34px;
+    border: 1px solid #303030;
+    border-radius: 5px;
+    background: #090909;
+}
+.local-editor .doc-tools button:hover { background: #222; border-color: #484848; }
+.local-editor .doc-tools button:active { background: #303030; }
+.local-editor .doc-tools button:disabled,
+.local-editor .doc-tools button:disabled * { opacity: 1; color: white; }
+.local-editor .doc-tools button label { font-size: 13px; font-weight: 500; }
+.local-editor textview.code, .local-editor textview.code text {
+    background: #0a0a0a;
+    font: 13px "Consolas", "Liberation Mono", monospace;
+    color: #d4d4d4;
+    caret-color: #fff;
+    line-height: 1.38;
+    padding: 0;
+}
+.local-editor textview.code text selection { background: #264f78; color: white; }
+/* Optional find and status strips, hidden on startup. */
+.local-editor .doc-find, .local-editor .doc-status {
+    background: #121212;
+    border-top: 1px solid #303030;
+    padding: 0 18px;
+}
+.local-editor .doc-find { padding: 9px 18px; }
+.local-editor .doc-find button,
+.local-editor .doc-find entry { min-height: 30px; border-radius: 6px; padding: 0 10px; }
+.local-editor .doc-find button label { font-size: 12px; }
+.local-editor .doc-find button:disabled, .local-editor .doc-status button:disabled { opacity: .45; }
+.local-editor .doc-find button.dismiss-find,
+.local-editor .doc-status button { background: transparent; border: 0; }
+.local-editor .doc-find button.dismiss-find:hover,
+.local-editor .doc-status button:hover { background: #272727; }
+.local-editor .doc-find button.dismiss-find label { font-size: 17px; font-weight: 400; }
+.local-editor .doc-status { min-height: 32px; }
+.local-editor .doc-status button { min-height: 25px; padding: 0 5px; }
+.local-editor .doc-status label { color: #aaa; font-size: 11.5px; }
+.local-editor .doc-status label.doc-filename { color: #d4d4d4; }
+.local-editor .doc-status label.doc-modified { color: #59dbad; }

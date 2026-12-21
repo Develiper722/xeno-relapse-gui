@@ -1,0 +1,162 @@
+/* Catalogue search and filters */
+.library-bar {
+    border-radius: 6px;
+    background: #111;
+    box-shadow: inset 0 0 0 1px #2b2b2b;
+}
+.library-bar:focus-within { box-shadow: inset 0 0 0 1px #666; }
+.library-bar entry.library-query {
+    min-height: 39px;
+    min-width: 48px;
+    padding: 0 15px;
+    border: none;
+    background: transparent;
+    box-shadow: none;
+    outline: none;
+}
+.library-query placeholder { color: #888; }
+.library-bar label.library-source {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: .55px;
+    margin-right: 10px;
+    color: #7e7e7e;
+}
+.library-filter > button {
+    padding: 0 15px;
+    background: transparent;
+    border-radius: 0;
+    border: none;
+}
+.library-filter > button:hover, .library-filter > button:checked { background: #262626; }
+.library-filter > button label, button.library-submit label {
+    font-size: 12px;
+    font-weight: bold;
+}
+button.library-submit {
+    padding: 0 18px;
+    background: white;
+    border-color: white;
+    border-radius: 0 6px 6px 0;
+}
+button.library-submit:hover { background: #dfdfdf; }
+button.library-submit label { color: #080808; }
+.library-ink { filter: invert(1); }
+.library-options {
+    padding: 8px;
+    background: #191919;
+    border-radius: 4px;
+}
+.library-options checkbutton { padding: 4px; }
+.library-options checkbutton label { margin-left: 6px; }
+.library-options checkbutton check {
+    color: white;
+    background-color: #111;
+    border: 1px solid #686868;
+    min-height: 14px;
+    min-width: 14px;
+    border-radius: 3px;
+}
+.library-options checkbutton check:checked { background-color: #444; }
+.library-empty { margin-top: 48px; }
+
+/* Reference cards are 370 × 385 at 1080 × 761. */
+flowbox.library-grid, .library-grid > flowboxchild,
+.library-grid > flowboxchild:hover {
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: transparent;
+}
+.card.library-card {
+    min-height: 347px;
+    background: #111;
+    border-color: #2b2b2b;
+}
+.library-cover {
+    border-radius: 5px;
+    background: #171717;
+}
+.library-meta {
+    min-height: 44px;
+    margin: 15px 0 11px;
+}
+.library-title {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: .04px;
+    line-height: 1.2;
+    margin-top: 1px;
+}
+.library-meta > .verified-tags { margin-right: 7px; }
+.library-meta.unverified .library-title { letter-spacing: -.22px; }
+.library-chip {
+    background: white;
+    min-height: 19px;
+    border-radius: 12px;
+    padding: 0 7px;
+}
+.library-chip label {
+    color: #090909;
+    font-size: 9px;
+    font-weight: 500;
+}
+.library-key { background: #ccc; }
+/* The key crop contains the grey chip as a negative alpha mask. Composite
+   on black before inversion to avoid a second grey square behind the icon. */
+.library-key .library-ink { background: #000; }
+.library-game {
+    background: #262626;
+    border: 1px solid #555;
+    border-radius: 3px;
+    min-height: 23px;
+    padding: 0 7px;
+    font-size: 11.5px;
+    font-weight: bold;
+}
+.library-stats { min-height: 16px; margin: 10px 0 25px; }
+.library-stat picture, .library-stat image { opacity: .5; }
+.library-stat label { color: #8c8c8c; font-size: 11px; }
+.library-footer {
+    border-top: 1px solid #2c2c2c;
+    padding-top: 10px;
+}
+.library-footer.small button {
+    padding: 0 7px;
+    min-height: 28px;
+}
+.library-footer.small button label { font-size: 11.5px; font-weight: 700; }
+.library-footer.small button.library-copy { min-width: 22px; }
+.library-footer.small button.library-open { min-width: 71px; }
+.library-footer.small button.library-execute { min-width: 84px; }
+.library-footer.small button.library-execute:disabled,
+.library-footer.small button.library-execute:disabled label { opacity: 1; color: white; }
+
+/* Sample client selection */
+.client-actions.small button label { font-size: 12px; font-weight: 500; }
+.client-counter { opacity: .55; }
+button.client-row {
+    background: #1a1a1a;
+    padding: 0 18px;
+    border: 1px solid #303030;
+    border-radius: 7px;
+    min-height: 58px;
+}
+button.client-row:hover { background: #222; }
+button.client-row:checked {
+    border-color: #ddd;
+    box-shadow: 0 0 3px rgba(255,255,255,.62);
+}
+button.client-row label.client-name { font-size: 13px; font-weight: 800; }
+button.client-row label.client-location { font-size: 11.5px; font-weight: 700; }
+button.client-row label.client-game { font-size: 10px; color: #aaa; font-weight: 400; }
+button.client-row label.client-pid {
+    font-family: monospace;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: .5px;
+}
+.client-details > button { min-height: 24px; min-width: 24px; padding: 0; border-radius: 7px; }
+.client-badge { min-height: 22px; border-radius: 3px; background: #06a96e; padding: 0 8px; }
+button.client-row .client-badge label { font-size: 11px; font-weight: bold; }
+.client-ring { min-height: 8px; min-width: 8px; border: 1px solid white; border-radius: 50%; }

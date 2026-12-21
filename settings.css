@@ -1,0 +1,102 @@
+/* Settings */
+.settings-nav.card {
+    margin: 28px 33px 0 28px;
+    background: #1a1a1a;
+    padding: 10px;
+    border-radius: 6px;
+}
+.pref-buttons button {
+    min-height: 23px;
+    padding: 0 9px;
+    border-radius: 4px;
+    border: 1px solid #2a2a2a;
+}
+.pref-buttons label { font-size: 11.5px; font-weight: 600; }
+.pref-buttons.startup-pages button { padding: 0 10px; min-height: 28px; }
+.pref-buttons button:checked { background: #383838; border-color: #525252; }
+.pref-buttons button:disabled label { opacity: .5; }
+.settings-content > box:first-child .settings-heading { margin-top: 31px; }
+.settings-content > box + box .settings-heading { margin-top: 38px; }
+.settings-heading { margin: 24px 18px 0 7px; }
+.settings-heading .section {
+    font-size: 11px;
+    letter-spacing: 2.25px;
+    font-weight: 900;
+    min-height: 14px;
+}
+.settings-heading .caption { color: #919191; font-size: 11px; min-height: 12px; }
+.settings-heading .rule { min-height: 1px; background: linear-gradient(to right, #aaa, #0a0a0a); }
+.card.pref { min-height: 56px; padding: 18px; }
+.card.pref .muted { color: #909090; font-size: 13px; letter-spacing: -.1px; }
+.pref-title { font-size: 14px; font-weight: 700; }
+.folders.small button { min-height: 23px; padding: 0 10px; border-radius: 4px; }
+.folders.small button label { font-size: 11.5px; font-weight: 500; }
+.folders.small button:disabled, .folders.small button:disabled label { opacity: 1; color: white; }
+switch.preference {
+    background: #333;
+    padding: 2px 3px;
+    min-width: 39px;
+    min-height: 18px;
+    border: none;
+    box-shadow: none;
+    border-radius: 13px;
+}
+switch.preference image { opacity: 0; min-height: 0; min-width: 0; -gtk-icon-size: 12px; }
+switch.preference slider {
+    background: #666;
+    min-width: 17px;
+    min-height: 17px;
+    padding: 0;
+    margin: 0;
+    border-radius: 50%;
+    border: none;
+    box-shadow: none;
+}
+switch.preference:hover slider { background: #888; }
+switch.preference:checked { background: #666; }
+switch.preference:checked slider { background: white; }
+switch.preference:disabled { opacity: 1; }
+.pref spinbutton, .pref dropdown > button {
+    min-height: 32px;
+    background: #090909;
+    color: #fff;
+    border-radius: 5px;
+    border: 1px solid #303030;
+    font-size: 13px;
+}
+.pref spinbutton text { padding: 0 10px; }
+.pref spinbutton button { border: none; border-left: 1px solid #303030; padding: 0 9px; }
+.pref dropdown > button { min-width: 70px; }
+.size-readout {
+    padding: 4px 14px;
+    min-height: 25px;
+    border-radius: 4px;
+    border: 1px solid #303030;
+    background: #090909;
+}
+.size-readout picture { opacity: .6; }
+.size-readout label { font-size: 12px; font-weight: 700; }
+.size-auto {
+    padding: 4px 10px;
+    background: #252525;
+    border: 1px solid #303030;
+    border-radius: 4px;
+}
+.size-auto label { font-size: 11.5px; color: #ccc; }
+.pref-buttons scale { padding: 0 8px; margin: 0; }
+.pref-buttons scale trough {
+    background: #666;
+    min-height: 3px;
+    border-radius: 2px;
+    border: none;
+}
+.pref-buttons scale highlight { background: #bbb; }
+.pref-buttons scale slider {
+    background: #fff;
+    margin: -5px;
+    min-width: 13px;
+    min-height: 13px;
+    border: none;
+    border-radius: 50%;
+    box-shadow: 0 0 4px #888;
+}

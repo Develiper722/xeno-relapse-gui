@@ -1,0 +1,7 @@
+#!/bin/sh
+set -eu
+case "$0" in
+    */*) directory=${0%/*} ;;
+    *) directory=. ;;
+esac
+exec /usr/bin/python3 -B "$directory/xeno.py" "$@"
